@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#FDF8F6">
+  <meta name="description" content="ハンドメイド3Dネイルチップ4セットの取扱ガイド。グミシールでの付け方、ぬるま湯オフ、サイズ診断、よくある質問をまとめています。">
+  <title>ハンドメイド ネイルチップ 取扱ガイド</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23FDF8F6'/%3E%3Cpath d='M10 26c0-10 2.4-18 6-18s6 8 6 18' fill='%23F4D5CC' stroke='%23B76E79' stroke-width='1.6'/%3E%3Ccircle cx='16' cy='12' r='1.8' fill='%23B76E79'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      --bg: #FDF8F6;
+      --bg-card: #FFFCFB;
+      --blush: #F6E4DE;
+      --blush-deep: #E8C9BE;
+      --rose: #C48B7A;
+      --rose-gold: #B76E79;
+      --rose-gold-deep: #9A5864;
+      --charcoal: #3A312E;
+      --charcoal-soft: #5C514C;
+      --muted: #8A7B74;
+      --line: rgba(183, 110, 121, 0.18);
+      --shadow: 0 10px 30px rgba(90, 58, 52, 0.08);
+      --radius: 22px;
+      --safe-top: env(safe-area-inset-top, 0px);
+      --safe-bottom: env(safe-area-inset-bottom, 0px);
+      --font: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", "Yu Gothic", YuGothic, Meiryo, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 0;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      font-family: var(--font);
+      background:
+        radial-gradient(1200px 420px at 50% -80px, #F8E8E2 0%, transparent 70%),
+        var(--bg);
+      color: var(--charcoal);
+      line-height: 1.8;
+      letter-spacing: 0.02em;
+      min-height: 100vh;
+      padding-bottom: calc(42vh + var(--safe-bottom));
+    }
+
+    img, svg { max-width: 100%; display: block; }
+
+    a { color: inherit; }
+
+    .skip {
+      position: absolute;
+      left: 12px;
+      top: -48px;
+      background: var(--charcoal);
+      color: #fff;
+      padding: 8px 12px;
+      border-radius: 8px;
+      z-index: 40;
+    }
+    .skip:focus { top: 12px; }
+
+    .wrap {
+      width: min(720px, calc(100% - 28px));
+      margin: 0 auto;
+    }
+
+    header.hero {
+      padding: calc(28px + var(--safe-top)) 0 18px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--rose-gold-deep);
+      font-size: 12px;
+      letter-spacing: 0.18em;
+      font-weight: 600;
+    }
+
+    .eyebrow::before,
+    .eyebrow::after {
+      content: "";
+      width: 22px;
+      height: 1px;
+      background: var(--rose);
+    }
+
+    h1 {
+      margin-top: 12px;
+      font-size: clamp(24px, 6.4vw, 34px);
+      line-height: 1.45;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+    }
+
+    .lead {
+      margin: 12px auto 0;
+      max-width: 34em;
+      color: var(--charcoal-soft);
+      font-size: 14px;
+    }
+
+    .hero-art {
+      margin: 22px auto 0;
+      width: min(280px, 78vw);
+    }
+
+    .nav-shell {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      padding: 8px 0 10px;
+      background: linear-gradient(180deg, rgba(253, 248, 246, 0.96), rgba(253, 248, 246, 0.88));
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .pills {
+      display: flex;
+      flex-wrap: nowrap;
+      justify-content: space-between;
+      gap: 6px;
+      padding: 2px 0 4px;
+    }
+
+    .pills a {
+      flex: 1 1 auto;
+      text-align: center;
+      text-decoration: none;
+      min-height: 42px;
+      padding: 8px 6px;
+      border-radius: 999px;
+      border: 1px solid var(--blush-deep);
+      background: #fff;
+      color: var(--charcoal);
+      font-size: 12px;
+      font-weight: 600;
+      white-space: nowrap;
+      box-shadow: 0 1px 0 rgba(255,255,255,0.8) inset;
+    }
+
+    .pills a[aria-current="true"] {
+      background: linear-gradient(180deg, #C98990, var(--rose-gold));
+      border-color: transparent;
+      color: #fff;
+    }
+
+    main { padding-top: 18px; }
+
+    section {
+      background: var(--bg-card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 22px 18px 20px;
+      margin-bottom: 16px;
+      scroll-margin-top: 78px;
+    }
+
+    .section-kicker {
+      color: var(--rose-gold);
+      font-size: 11px;
+      letter-spacing: 0.16em;
+      font-weight: 700;
+    }
+
+    h2 {
+      font-size: 22px;
+      line-height: 1.4;
+      margin: 4px 0 8px;
+      letter-spacing: 0.04em;
+    }
+
+    .section-lead {
+      color: var(--charcoal-soft);
+      font-size: 14px;
+      margin-bottom: 16px;
+    }
+
+    .kit-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .kit-item {
+      background: linear-gradient(180deg, #FFF8F6, #FBEDEA);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 14px 12px 12px;
+      min-height: 118px;
+    }
+
+    .kit-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      background: #fff;
+      color: var(--rose-gold-deep);
+      margin-bottom: 8px;
+      border: 1px solid var(--line);
+    }
+
+    .kit-item h3 {
+      font-size: 14px;
+      line-height: 1.45;
+      overflow-wrap: anywhere;
+      word-break: keep-all;
+    }
+
+    .kit-item p {
+      margin-top: 4px;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.6;
+    }
+
+    .note {
+      margin-top: 14px;
+      padding: 12px 14px;
+      border-radius: 14px;
+      background: #F8EEEA;
+      color: var(--charcoal-soft);
+      font-size: 13px;
+    }
+
+    .steps { display: grid; gap: 12px; }
+
+    .step {
+      display: grid;
+      grid-template-columns: 42px 1fr;
+      gap: 12px;
+      align-items: start;
+      padding: 12px;
+      border-radius: 16px;
+      background: #fff;
+      border: 1px solid var(--line);
+    }
+
+    .step-num {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      color: #fff;
+      font-weight: 700;
+      background: linear-gradient(180deg, #D09AA0, var(--rose-gold));
+    }
+
+    .step h3 {
+      font-size: 15px;
+      line-height: 1.5;
+      line-break: strict;
+      word-break: keep-all;
+      overflow-wrap: break-word;
+    }
+
+    .step p {
+      margin-top: 4px;
+      color: var(--charcoal-soft);
+      font-size: 13px;
+    }
+
+    .size-form {
+      display: grid;
+      gap: 12px;
+    }
+
+    .field label {
+      display: block;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .stepper {
+      display: grid;
+      grid-template-columns: 48px 1fr 48px;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .stepper button,
+    .preset,
+    .faq-btn {
+      appearance: none;
+      -webkit-appearance: none;
+      border: 0;
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    .stepper button {
+      height: 48px;
+      border-radius: 14px;
+      background: var(--blush);
+      color: var(--rose-gold-deep);
+      font-size: 24px;
+      font-weight: 600;
+    }
+
+    .stepper input {
+      width: 100%;
+      height: 48px;
+      border-radius: 14px;
+      border: 1px solid var(--blush-deep);
+      background: #fff;
+      text-align: center;
+      font-size: 18px;
+      font-family: inherit;
+      color: var(--charcoal);
+    }
+
+    .presets {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .preset {
+      min-height: 44px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: #fff;
+      border: 1px solid var(--blush-deep);
+      color: var(--charcoal-soft);
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    .result {
+      margin-top: 14px;
+      padding: 16px;
+      border-radius: 18px;
+      background: linear-gradient(180deg, #FFF7F5, #F8E8E3);
+      border: 1px solid var(--line);
+      min-height: 118px;
+    }
+
+    .result-size {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+    }
+
+    .result-size strong {
+      font-size: 34px;
+      letter-spacing: 0.08em;
+      color: var(--rose-gold-deep);
+      line-height: 1;
+    }
+
+    .result p {
+      margin-top: 8px;
+      font-size: 13px;
+      color: var(--charcoal-soft);
+    }
+
+    .table-wrap {
+      margin-top: 16px;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 0;
+      background: #fff;
+      font-size: 13px;
+    }
+
+    th, td {
+      padding: 10px 8px;
+      text-align: center;
+      border-bottom: 1px solid var(--line);
+    }
+
+    th {
+      background: #F8EEEA;
+      color: var(--rose-gold-deep);
+      font-weight: 700;
+    }
+
+    tr:last-child td { border-bottom: 0; }
+
+    .faq-list { display: grid; gap: 8px; }
+
+    .faq-item {
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: #fff;
+      overflow: hidden;
+    }
+
+    .faq-btn {
+      width: 100%;
+      text-align: left;
+      background: transparent;
+      padding: 14px 14px 14px 16px;
+      display: grid;
+      grid-template-columns: 1fr 28px;
+      gap: 8px;
+      align-items: center;
+      color: var(--charcoal);
+      font-size: 14px;
+      font-weight: 700;
+      line-height: 1.55;
+    }
+
+    .faq-icon {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: var(--blush);
+      color: var(--rose-gold-deep);
+      font-size: 18px;
+      line-height: 1;
+    }
+
+    .faq-panel {
+      display: none;
+      padding: 0 16px 14px;
+      color: var(--charcoal-soft);
+      font-size: 13px;
+    }
+
+    .faq-item.open .faq-panel { display: block; }
+    .faq-item.open .faq-icon { transform: rotate(45deg); }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 12px;
+      padding: 8px 8px 18px;
+    }
+
+    @media (max-width: 429px) {
+      .kit-grid { grid-template-columns: 1fr; }
+      .kit-item { min-height: 0; }
+    }
+
+    @media (min-width: 640px) {
+      section { padding: 28px 26px 24px; }
+      .kit-grid { grid-template-columns: repeat(4, 1fr); }
+      .size-form { grid-template-columns: 1fr 1fr; }
+      .presets, .result, .table-wrap, .size-help { grid-column: 1 / -1; }
+      .pills { justify-content: center; }
+      .pills a { flex: 0 0 auto; padding: 8px 14px; font-size: 13px; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">本文へスキップ</a>
+
+  <header class="hero wrap">
+    <p class="eyebrow">HANDMADE NAIL CARE</p>
+    <h1>ハンドメイド ネイルチップ<br>取扱ガイド</h1>
+    <p class="lead">楽天ハンドメイドの3Dネイルチップ4セットを、グミシールだけで美しく楽しむためのやさしいご案内です。液体グルーもアルコールシートも使いません。</p>
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 280 92" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <ellipse cx="140" cy="78" rx="108" ry="8" fill="#EED6CE"/>
+        <path d="M46 70c0-28 10-50 24-50s24 22 24 50" fill="#F4D5CC" stroke="#C48B7A" stroke-width="1.4"/>
+        <path d="M98 70c0-32 11-56 26-56s26 24 26 56" fill="#F7DDD6" stroke="#C48B7A" stroke-width="1.4"/>
+        <path d="M154 70c0-30 10-54 24-54s24 24 24 54" fill="#F4D5CC" stroke="#C48B7A" stroke-width="1.4"/>
+        <path d="M206 70c0-26 9-46 22-46s22 20 22 46" fill="#F7DDD6" stroke="#C48B7A" stroke-width="1.4"/>
+        <circle cx="70" cy="34" r="3.2" fill="#B76E79"/>
+        <circle cx="124" cy="28" r="3.6" fill="#B76E79"/>
+        <circle cx="178" cy="30" r="3.2" fill="#B76E79"/>
+        <circle cx="228" cy="36" r="2.8" fill="#B76E79"/>
+      </svg>
+    </div>
+  </header>
+
+  <div class="nav-shell">
+    <nav class="wrap pills" aria-label="ページ内ジャンプ">
+      <a href="#kit" data-jump="kit">セット内容</a>
+      <a href="#apply" data-jump="apply">付け方</a>
+      <a href="#remove" data-jump="remove">外し方</a>
+      <a href="#size" data-jump="size">サイズ目安</a>
+      <a href="#faq" data-jump="faq">Q&amp;A</a>
+    </nav>
+  </div>
+
+  <main id="main" class="wrap">
+    <section id="kit">
+      <p class="section-kicker">CONTENTS</p>
+      <h2>セット内容</h2>
+      <p class="section-lead">届いたら、まずは中身をご確認ください。本セットは粘着グミシールで装着するノンリキッド仕様です。</p>
+      <div class="kit-grid">
+        <article class="kit-item">
+          <div class="kit-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M8 20c0-7 1.6-13 4-13s4 6 4 13" stroke="currentColor" stroke-width="1.6"/><path d="M7 20h10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </div>
+          <h3>ハンドメイド<br>3Dネイルチップ</h3>
+          <p>4デザイン。立体感のある仕上がりを楽しめます。</p>
+        </article>
+        <article class="kit-item">
+          <div class="kit-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="5" y="7" width="14" height="10" rx="5" stroke="currentColor" stroke-width="1.6"/><path d="M8 12h8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </div>
+          <h3>強力粘着<br>グミシール</h3>
+          <p>爪幅に合わせて貼る、やさしい密着タイプです。</p>
+        </article>
+        <article class="kit-item">
+          <div class="kit-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M5 16.5 16.5 5l2.5 2.5L7.5 19H5v-2.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>ミニ爪やすり</h3>
+          <p>チップのサイドを整えて、フィット感を高めます。</p>
+        </article>
+        <article class="kit-item">
+          <div class="kit-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M6 18 18 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M14.5 5.5 18.5 9.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </div>
+          <h3>ウッドスティック</h3>
+          <p>外すときに根元やサイドへ、ゆっくり隙間をつくります。</p>
+        </article>
+      </div>
+      <p class="note">液体ネイルグルーやアルコールワイプはセットに含まれません。装着前は石鹸で手を洗い、清潔で乾いた爪へグミシールを貼ってください。</p>
+    </section>
+
+    <section id="apply">
+      <p class="section-kicker">HOW TO APPLY</p>
+      <h2>3ステップで簡単装着</h2>
+      <p class="section-lead">付け方のポイントは、油分と水分を残さないこと。乾いた爪ほどグミシールがしっかり密着します。</p>
+      <div class="steps">
+        <article class="step">
+          <div class="step-num">1</div>
+          <div>
+            <h3>石鹸で洗い、油分と水分を拭き取る</h3>
+            <p>石鹸で手を洗い、乾いたタオルで爪の油分・水分をしっかり拭き取ります。クリームやハンドオイルが残っていると密着が弱くなるため、装着直前の保湿は控えてください。</p>
+          </div>
+        </article>
+        <article class="step">
+          <div class="step-num">2</div>
+          <div>
+            <h3>グミシールを貼り、45度で密着</h3>
+            <p>爪の幅に合うグミシールを貼り、甘皮側から45度の角度でチップを密着させます。約15秒、指の腹でしっかり押さえてください。端まで浮かないよう、中央からサイドへ圧をかけると安定します。</p>
+          </div>
+        </article>
+        <article class="step">
+          <div class="step-num">3</div>
+          <div>
+            <h3>装着後1〜2時間は水仕事を避ける</h3>
+            <p>装着後1〜2時間は水仕事を避けると密着度アップ＆長持ちします。このあいだに粘着が落ち着き、日常使いで外れにくくなります。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="remove">
+      <p class="section-kicker">GENTLE REMOVAL</p>
+      <h2>爪を傷めない優しい外し方</h2>
+      <p class="section-lead">無理に引き抜かず、ぬるま湯オフでゆっくり外しましょう。自爪をいたわりながら、チップもきれいに残せます。</p>
+      <div class="steps">
+        <article class="step">
+          <div class="step-num">1</div>
+          <div>
+            <h3>40℃前後のぬるま湯に浸す</h3>
+            <p>40℃前後のぬるま湯に指先を3〜5分浸します。熱すぎるお湯は避け、心地よい温度でグミシールをやわらかくしてください。</p>
+          </div>
+        </article>
+        <article class="step">
+          <div class="step-num">2</div>
+          <div>
+            <h3>ウッドスティックで隙間をつくる</h3>
+            <p>付属のウッドスティックで、根元・サイドからゆっくり隙間を作ります。左右どちらか一方からこじ開けず、少しずつ浮かせるのが爪への負担を減らすコツです。</p>
+          </div>
+        </article>
+        <article class="step">
+          <div class="step-num">3</div>
+          <div>
+            <h3>残ったグミシールを丸めて外す</h3>
+            <p>残ったグミシールを丸めて外せば、チップは何度でも繰り返し再利用OKです。外したチップは汚れを落としてよく乾かし、次のグミシール交換まで保管してください。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="size">
+      <p class="section-kicker">SIZE GUIDE</p>
+      <h2>サイズ目安＆かんたんサイズ診断</h2>
+      <p class="section-lead">親指と中指の爪幅をmmで入れると、おすすめサイズ（XS / S / M / L）とその場で表示します。少し大きいときは、付属のミニ爪やすりでサイドを優しく削るとフィット感が整います。</p>
+
+      <div class="size-form">
+        <div class="field">
+          <label for="thumb">親指の幅（mm）</label>
+          <div class="stepper">
+            <button type="button" data-step="-0.5" data-target="thumb" aria-label="親指の幅を0.5mm減らす">−</button>
+            <input id="thumb" name="thumb" type="number" inputmode="decimal" min="8" max="22" step="0.5" value="15.0" aria-describedby="size-result">
+            <button type="button" data-step="0.5" data-target="thumb" aria-label="親指の幅を0.5mm増やす">＋</button>
+          </div>
+        </div>
+        <div class="field">
+          <label for="middle">中指の幅（mm）</label>
+          <div class="stepper">
+            <button type="button" data-step="-0.5" data-target="middle" aria-label="中指の幅を0.5mm減らす">−</button>
+            <input id="middle" name="middle" type="number" inputmode="decimal" min="7" max="18" step="0.5" value="12.0" aria-describedby="size-result">
+            <button type="button" data-step="0.5" data-target="middle" aria-label="中指の幅を0.5mm増やす">＋</button>
+          </div>
+        </div>
+        <div class="presets" aria-label="よく使うサイズの目安">
+          <button type="button" class="preset" data-thumb="13.0" data-middle="10.5">細めの目安</button>
+          <button type="button" class="preset" data-thumb="14.5" data-middle="11.5">標準よりやや細め</button>
+          <button type="button" class="preset" data-thumb="15.5" data-middle="12.5">標準の目安</button>
+          <button type="button" class="preset" data-thumb="17.0" data-middle="13.5">ゆったりめ</button>
+        </div>
+        <div class="result" id="size-result" role="status" aria-live="polite">
+          <div class="result-size">
+            <span>おすすめ</span>
+            <strong id="size-label">M</strong>
+          </div>
+          <p id="size-tip">親指と中指の幅を入れると、すぐにサイズとフィットのコツが表示されます。</p>
+        </div>
+        <p class="note size-help">測り方：爪のいちばん広い部分を、定規やメジャーで水平に測ります。利き手と反対の手で測ると安定します。親指と中指でサイズが分かれた場合は、大きいほうに合わせてからやすりで微調整してください。</p>
+        <div class="table-wrap">
+          <table>
+            <caption class="skip">ネイルチップのサイズ目安表</caption>
+            <thead>
+              <tr>
+                <th>サイズ</th>
+                <th>親指の幅</th>
+                <th>中指の幅</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>XS</td>
+                <td>12.0〜13.4 mm</td>
+                <td>10.0〜10.9 mm</td>
+              </tr>
+              <tr>
+                <td>S</td>
+                <td>13.5〜14.9 mm</td>
+                <td>11.0〜11.9 mm</td>
+              </tr>
+              <tr>
+                <td>M</td>
+                <td>15.0〜16.4 mm</td>
+                <td>12.0〜12.9 mm</td>
+              </tr>
+              <tr>
+                <td>L</td>
+                <td>16.5〜18.0 mm</td>
+                <td>13.0〜14.5 mm</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <p class="section-kicker">Q&amp;A</p>
+      <h2>よくある質問</h2>
+      <p class="section-lead">装着前後に迷いやすいポイントをまとめました。気になる項目をタップしてご覧ください。</p>
+      <div class="faq-list">
+        <article class="faq-item">
+          <button class="faq-btn" type="button" aria-expanded="false" aria-controls="faq-1" id="faq-btn-1">
+            <span>どのくらい持ちますか？</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-panel" id="faq-1" role="region" aria-labelledby="faq-btn-1">
+            目安は1〜3日です。装着前に爪の油分と水分を丁寧に拭き取り、装着後1〜2時間は水仕事を控えると密着が安定し、より長持ちしやすくなります。日常の動きや手を使う頻度によって個人差があります。
+          </div>
+        </article>
+        <article class="faq-item">
+          <button class="faq-btn" type="button" aria-expanded="false" aria-controls="faq-2" id="faq-btn-2">
+            <span>お風呂や手洗いは大丈夫ですか？</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-panel" id="faq-2" role="region" aria-labelledby="faq-btn-2">
+            短時間の手洗い程度であればお使いいただけます。装着直後の1〜2時間は水仕事を避けてください。長時間のお湯や入浴ではグミシールがゆるみやすくなるため、大切な予定の前に装着するのがおすすめです。外すときはぬるま湯オフが安心です。
+          </div>
+        </article>
+        <article class="faq-item">
+          <button class="faq-btn" type="button" aria-expanded="false" aria-controls="faq-3" id="faq-btn-3">
+            <span>繰り返し使えますか？</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-panel" id="faq-3" role="region" aria-labelledby="faq-btn-3">
+            はい。グミシールを交換すれば、チップは何度でも再利用できます。外したあとは汚れをやさしく落とし、よく乾かしてから保管してください。粘着力が落ちたグミシールは新しいものに取り替えてください。
+          </div>
+        </article>
+        <article class="faq-item">
+          <button class="faq-btn" type="button" aria-expanded="false" aria-controls="faq-4" id="faq-btn-4">
+            <span>サイズが少し大きい場合は？</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-panel" id="faq-4" role="region" aria-labelledby="faq-btn-4">
+            付属のミニ爪やすりで、チップのサイドを少しずつ優しく削って調整できます。一度に削りすぎず、試し付けしながら合わせてください。削った断面は軽くならすと、肌あたりもなめらかになります。
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <p>ハンドメイド ネイルチップ 取扱ガイド<br>グミシール装着・ぬるま湯オフ対応</p>
+  </footer>
+
+  <script>
+    (function () {
+      var SIZE_ORDER = { XS: 0, S: 1, M: 2, L: 3 };
+      var SIZE_TIPS = {
+        XS: "細めの爪向けです。ぴったりならそのまま装着し、サイドに余裕があればミニやすりで軽く整えてください。",
+        S: "やや細めの爪に合いやすいサイズです。甘皮側まで浮かないか確認し、必要ならサイドを少し削ってください。",
+        M: "標準的な爪幅に合わせやすいサイズです。装着前に親指と中指で試し、フィットを確かめてください。",
+        L: "ゆったりめの爪向けです。大きい場合は付属のミニやすりでサイドを優しく削り、密着面を合わせてください。"
+      };
+
+      function classifyThumb(mm) {
+        if (mm < 12.0) return "XS";
+        if (mm <= 13.4) return "XS";
+        if (mm <= 14.9) return "S";
+        if (mm <= 16.4) return "M";
+        return "L";
+      }
+
+      function classifyMiddle(mm) {
+        if (mm < 10.0) return "XS";
+        if (mm <= 10.9) return "XS";
+        if (mm <= 11.9) return "S";
+        if (mm <= 12.9) return "M";
+        return "L";
+      }
+
+      function largerSize(a, b) {
+        return SIZE_ORDER[a] >= SIZE_ORDER[b] ? a : b;
+      }
+
+      function parseMm(value) {
+        if (value === "" || value === null || typeof value === "undefined") return NaN;
+        var n = Number(value);
+        return Number.isFinite(n) ? n : NaN;
+      }
+
+      function updateSize() {
+        var thumb = parseMm(document.getElementById("thumb").value);
+        var middle = parseMm(document.getElementById("middle").value);
+        var label = document.getElementById("size-label");
+        var tip = document.getElementById("size-tip");
+
+        if (!Number.isFinite(thumb) || !Number.isFinite(middle)) {
+          label.textContent = "—";
+          tip.textContent = "親指と中指の幅をmmで入力すると、おすすめサイズをすぐに表示します。";
+          return;
+        }
+
+        var thumbSize = classifyThumb(thumb);
+        var middleSize = classifyMiddle(middle);
+        var recommended = largerSize(thumbSize, middleSize);
+        var extra = "";
+
+        if (thumb < 12 || middle < 10) {
+          extra = " 表の最小目安より細い場合はXSを基準に、必要ならサイドを整えてください。";
+        } else if (thumb > 18 || middle > 14.5) {
+          extra = " 表の最大目安を超える場合はLを基準に、ミニやすりで形を合わせてください。";
+        } else if (thumbSize !== middleSize) {
+          extra = " 親指は" + thumbSize + "、中指は" + middleSize + "の目安です。大きいほうに合わせてから微調整すると安心です。";
+        }
+
+        label.textContent = recommended;
+        tip.textContent = SIZE_TIPS[recommended] + extra + " 付属のミニ爪やすりでサイドを優しく削ると、フィット感をさらに整えられます。";
+      }
+
+      function clampInput(input) {
+        var min = Number(input.min);
+        var max = Number(input.max);
+        var value = parseMm(input.value);
+        if (!Number.isFinite(value)) return;
+        if (value < min) input.value = min.toFixed(1);
+        if (value > max) input.value = max.toFixed(1);
+      }
+
+      document.getElementById("thumb").addEventListener("input", updateSize);
+      document.getElementById("middle").addEventListener("input", updateSize);
+      document.getElementById("thumb").addEventListener("change", function () {
+        clampInput(this);
+        updateSize();
+      });
+      document.getElementById("middle").addEventListener("change", function () {
+        clampInput(this);
+        updateSize();
+      });
+
+      document.querySelectorAll("[data-step]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var input = document.getElementById(btn.getAttribute("data-target"));
+          var next = (parseMm(input.value) || 0) + Number(btn.getAttribute("data-step"));
+          input.value = next.toFixed(1);
+          clampInput(input);
+          updateSize();
+        });
+      });
+
+      document.querySelectorAll(".preset").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          document.getElementById("thumb").value = Number(btn.getAttribute("data-thumb")).toFixed(1);
+          document.getElementById("middle").value = Number(btn.getAttribute("data-middle")).toFixed(1);
+          updateSize();
+        });
+      });
+
+      document.querySelectorAll(".faq-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var item = btn.closest(".faq-item");
+          var open = item.classList.contains("open");
+          document.querySelectorAll(".faq-item").forEach(function (other) {
+            other.classList.remove("open");
+            other.querySelector(".faq-btn").setAttribute("aria-expanded", "false");
+          });
+          if (!open) {
+            item.classList.add("open");
+            btn.setAttribute("aria-expanded", "true");
+          }
+        });
+      });
+
+      var pills = document.querySelectorAll(".pills a");
+      var sections = ["kit", "apply", "remove", "size", "faq"].map(function (id) {
+        return document.getElementById(id);
+      });
+
+      function setCurrent(id) {
+        pills.forEach(function (pill) {
+          if (pill.getAttribute("data-jump") === id) {
+            pill.setAttribute("aria-current", "true");
+          } else {
+            pill.removeAttribute("aria-current");
+          }
+        });
+      }
+
+      function updateCurrentFromScroll() {
+        var nav = document.querySelector(".nav-shell");
+        var offset = (nav ? nav.getBoundingClientRect().height : 110) + 16;
+        var current = sections[0].id;
+        sections.forEach(function (section) {
+          if (section.getBoundingClientRect().top - offset <= 0) current = section.id;
+        });
+        var nearBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 8;
+        if (nearBottom) current = "faq";
+        setCurrent(current);
+      }
+
+      window.addEventListener("scroll", updateCurrentFromScroll, { passive: true });
+      window.addEventListener("resize", updateCurrentFromScroll);
+
+      pills.forEach(function (pill) {
+        pill.addEventListener("click", function () {
+          setCurrent(pill.getAttribute("data-jump"));
+        });
+      });
+
+      updateCurrentFromScroll();
+      updateSize();
+    })();
+  </script>
+</body>
+</html>
